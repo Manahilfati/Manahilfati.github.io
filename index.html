@@ -37,6 +37,6 @@ p{color:#ddd;line-height:1.6}
 <div class="card" id="suggestions"><h2>Suggestions</h2><p>What should I learn or build next? Share your idea with me.</p><textarea id="sug" placeholder="Write your suggestion here..." style="width:100%;height:90px;border-radius:12px;padding:10px;box-sizing:border-box;background:white;color:black"></textarea><br><br><button onclick="window.open('https://github.com/Manahilfati/Manahilfati.github.io/issues/new?title=Website%20suggestion&body='+encodeURIComponent(document.getElementById('sug').value))">Send suggestion</button></div>
 <div class="card"><h2>Need a smile?</h2><p id="compliment">Press the button and get kind words.</p><button onclick="var c=['You are doing great today.','Your smile can make someone happy.','You are smarter than you think.','Keep going, you are learning fast.','Today is a good day because you are here.'];document.getElementById('compliment').textContent=c[Math.floor(Math.random()*c.length)]">Give me a compliment</button></div>
 
-<script>var score=0,playing=false;function startGame(){score=0;playing=true;document.getElementById('score').textContent='Score: 0';setTimeout(function(){playing=false;document.getElementById('score').textContent='Time up! Your score: '+score},10000)}function tapStar(){if(!playing)return;score++;document.getElementById('score').textContent='Score: '+score;var s=document.getElementById('star');s.style.left=Math.random()*240+'px';s.style.top=Math.random()*160+'px'}</script>></div>
+
 </body>
 </html>
